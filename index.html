@@ -1,6 +1,31 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yeti Pensif Planner</title><style>body{font-family:Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.55;color:#222}h1{font-size:26px}a{color:#0a7a45}</style></head><body>
-<h1>Yeti Pensif Planner</h1>
-<p>Yeti Pensif Planner is a personal scheduling tool used by one creator (TikTok <a href="https://www.tiktok.com/@gta6_clip05">@gta6_clip05</a>, YouTube channel "Yeti Pensif") to plan and publish his own short videos to his own TikTok and YouTube accounts.</p>
-<p>The creator connects his own account with TikTok Login Kit, picks one of his own videos, writes the caption, chooses a time slot and the app publishes the video to his account through the Content Posting API.</p>
-<ul><li><a href="terms.html">Terms of Service</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="icon.png" type="image/png"><link rel="shortcut icon" href="favicon.ico"><link rel="apple-touch-icon" href="apple-touch-icon.png"><title>Yeti Pensif Planner - schedule your short videos on TikTok and YouTube</title><meta name="description" content="Yeti Pensif Planner is a scheduling tool for a creator's own short videos on TikTok and YouTube Shorts."><style>*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.6;color:#1b2430;background:#f5f8fb}header{background:#0f1b2d;color:#fff}nav{max-width:960px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}nav img{width:40px;height:40px;border-radius:50%}nav b{font-size:18px;margin-right:auto}nav a{color:#cfe3ff;text-decoration:none;font-size:15px}nav a:hover{color:#fff}.hero{max-width:960px;margin:auto;padding:48px 20px;display:flex;gap:32px;align-items:center;flex-wrap:wrap}.hero img{width:180px;height:180px;border-radius:50%}.hero h1{font-size:34px;margin:0 0 10px}.hero p{margin:0;color:#cfe3ff;max-width:560px}main{max-width:960px;margin:auto;padding:28px 20px}h2{font-size:24px;margin:34px 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:#fff;border:1px solid #dbe5ee;border-radius:10px;padding:18px}.card h3{margin:0 0 6px;font-size:17px}ol,ul{padding-left:22px}a{color:#0a7a45}footer{background:#0f1b2d;color:#9db4cf;text-align:center;padding:22px 16px;margin-top:40px;font-size:14px}footer a{color:#cfe3ff}</style></head><body>
+<header><nav><img src="icon.png" alt="Yeti Pensif Planner logo"><b>Yeti Pensif Planner</b><a href="index.html">Home</a><a href="index.html#features">Features</a><a href="index.html#how">How it works</a><a href="index.html#faq">FAQ</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav></header>
+<div style="background:#0f1b2d;color:#fff"><div class="hero"><img src="icon.png" alt="Yeti Pensif Planner logo"><div><h1>Plan your short videos once, publish them on time</h1><p>Yeti Pensif Planner is a scheduling tool for the creator's own short videos. Pick a video, write the caption, choose a time slot, and the app publishes it to your own TikTok and YouTube accounts.</p></div></div></div>
+<main>
+<h2 id="features">Features</h2>
+<div class="grid">
+<div class="card"><h3>Video library</h3><p>All finished vertical videos (9:16) with their caption and hashtags are listed in one place. Videos already published are hidden automatically.</p></div>
+<div class="card"><h3>Planning calendar</h3><p>Choose daily time slots (for example 7:00, 11:00, 15:00, 19:00, 23:00) and the app fills the calendar day by day, one video per slot.</p></div>
+<div class="card"><h3>TikTok and YouTube</h3><p>Connect your own TikTok account with TikTok Login Kit and your own YouTube channel. Publish to TikTok first and to YouTube a few minutes later.</p></div>
+<div class="card"><h3>Full control</h3><p>Edit a title, change a time, publish now or cancel any scheduled post at any moment. A simulation mode lets you test without publishing.</p></div>
+</div>
+<h2 id="how">How it works</h2>
+<ol>
+<li>Open the app on your computer and click <b>Connect</b> next to TikTok. You sign in on TikTok's own page and approve the permissions. The app never sees your password.</li>
+<li>In the <b>Library</b>, select your videos and click <b>Plan</b>. Pick the platforms, the first day and the time slots.</li>
+<li>The app publishes each video at its time through the TikTok Content Posting API and the YouTube Data API, using the caption and hashtags you wrote.</li>
+<li>Follow every post in <b>Planning</b>: scheduled, published or failed, with a link to the published video.</li>
+</ol>
+<h2>TikTok permissions used</h2>
+<ul>
+<li><b>user.info.basic</b>: show which TikTok account is connected.</li>
+<li><b>video.publish</b> and <b>video.upload</b>: send your own videos, with the caption you chose, to your own account.</li>
+</ul>
+<h2 id="faq">FAQ</h2>
+<div class="card"><h3>Who can use it?</h3><p>The app is a personal tool: it is used by one creator on his own accounts. It does not publish on behalf of other people.</p></div><br>
+<div class="card"><h3>Where is my data stored?</h3><p>Everything stays on the creator's own computer: the video list, the planning and the access tokens. Nothing is sold or shared. See the <a href="privacy.html">Privacy Policy</a>.</p></div><br>
+<div class="card"><h3>How do I disconnect?</h3><p>Click <b>Disconnect</b> in the app, or remove the app's access in TikTok (Settings and privacy, Security and permissions, Apps and services).</p></div><br>
+<div class="card"><h3>Who made it and how can I contact them?</h3><p>Yeti Pensif Planner is made for the creator behind TikTok <a href="https://www.tiktok.com/@gta6_clip05">@gta6_clip05</a> and the YouTube channel "Yeti Pensif". Contact: send a message on that TikTok profile.</p></div>
+</main>
+<footer>&copy; 2026 Yeti Pensif Planner &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="https://www.tiktok.com/@gta6_clip05">TikTok @gta6_clip05</a></footer>
 </body></html>
